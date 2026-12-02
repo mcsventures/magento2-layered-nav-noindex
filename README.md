@@ -130,6 +130,8 @@ This module is free under the MIT license and comes without warranty. Report pro
 
 Keeping filter pages out of the index is one part of catalog SEO. Page speed and clean code matter as much. Our team can check both with a [Magento speed optimization](https://www.mconnectmedia.com/magento-speed-optimization) project or a [Magento code audit](https://www.mconnectmedia.com/magento-code-audit). For more SEO control, see our paid extensions [SEO Optimization](https://www.mconnectmedia.com/seo-optimization.html) and [Advance Rich Snippets](https://www.mconnectmedia.com/advance-rich-snippets-m2.html). For anything else, [contact us](https://www.mconnectmedia.com/contact).
 
+For ongoing help, see our [Magento support plans](https://www.mconnectmedia.com/magento-support-services). If your store needs filter or SEO rules this module doesn't have, our [Magento module development](https://www.mconnectmedia.com/magento-module-development) team builds them.
+
 ## More free extensions from M-Connect Media
 
 - Payflow Guard: [GitHub](https://github.com/mcsventures/magento2-payflow-guard), [product page](https://www.mconnectmedia.com/magento-2-payflow-guard.html)
