@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <mconnect_layered_nav_noindex>
+            <general>
+                <enabled>1</enabled>
+                <robots>NOINDEX,FOLLOW</robots>
+                <allowed_params>p</allowed_params>
+                <ignored_params>utm_source,utm_medium,utm_campaign,utm_term,utm_content,gclid,fbclid,msclkid</ignored_params>
+                <indexable_attributes></indexable_attributes>
+            </general>
+            <search>
+                <noindex>1</noindex>
+            </search>
+            <pagination>
+                <noindex>0</noindex>
+            </pagination>
+        </mconnect_layered_nav_noindex>
+    </default>
+</config>

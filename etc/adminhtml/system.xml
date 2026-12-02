@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <tab id="mconnect" translate="label" sortOrder="900">
+            <label>M-Connect Media</label>
+        </tab>
+        <section id="mconnect_layered_nav_noindex" translate="label" type="text" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Layered Navigation Noindex</label>
+            <tab>mconnect</tab>
+            <resource>Mconnect_LayeredNavNoindex::config</resource>
+            <group id="general" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Category Filter Pages</label>
+                <field id="enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Enabled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Master switch. When set to No, the module changes nothing on any page.</comment>
+                </field>
+                <field id="robots" translate="label comment" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Robots Value</label>
+                    <source_model>Mconnect\LayeredNavNoindex\Model\Config\Source\Robots</source_model>
+                    <comment>Used on filtered category pages, search pages and, if turned on, paginated pages. NOINDEX,FOLLOW still lets crawlers follow product links.</comment>
+                    <depends>
+                        <field id="enabled">1</field>
+                    </depends>
+                </field>
+                <field id="allowed_params" translate="label comment" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Allowed Parameters</label>
+                    <comment>Comma separated. These query parameters keep a category page indexable. Default: p (pagination).</comment>
+                    <depends>
+                        <field id="enabled">1</field>
+                    </depends>
+                </field>
+                <field id="ignored_params" translate="label comment" type="textarea" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Ignored Parameters</label>
+                    <comment>Comma separated tracking parameters that never change robots. A trailing * matches a prefix, for example utm_*. The parameters that Magento full page cache strips from its cache key (utm_*, gclid, fbclid, msclkid, mc_*, _gl and a few more) are always ignored.</comment>
+                    <depends>
+                        <field id="enabled">1</field>
+                    </depends>
+                </field>
+                <field id="indexable_attributes" translate="label comment" type="text" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Indexable Attribute Filters</label>
+                    <comment>Comma separated attribute codes, for example color,manufacturer. A category page filtered by exactly one of these, with one value and no other filter or sort parameter, stays indexable. Leave empty to noindex every filter page.</comment>
+                    <depends>
+                        <field id="enabled">1</field>
+                    </depends>
+                </field>
+            </group>
+            <group id="search" translate="label" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Search Result Pages</label>
+                <field id="noindex" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Noindex Search Results</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Applies to catalogsearch/result and catalogsearch/advanced/result. Works only while the master switch is Yes.</comment>
+                </field>
+            </group>
+            <group id="pagination" translate="label" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Paginated Category Pages</label>
+                <field id="noindex" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Noindex Page 2 and Later</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>When Yes, category pages with p greater than 1 get the robots value above. Default No. Works only while the master switch is Yes.</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
