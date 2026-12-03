@@ -72,6 +72,31 @@ With Enabled set to No, the module changes nothing on any page.
 | PHP | 7.4 or later (any version your Magento release supports) |
 | Themes | Luma, Hyva, or any theme using the standard page head |
 
+<!-- mcm-screenshots:start -->
+## Video guide
+
+[![Layered Nav Noindex for Magento 2 video guide](docs/guide-poster.jpg)](docs/guide.mp4)
+
+Click the image to watch the video guide (MP4).
+
+## Screenshots
+
+![Layered Nav Noindex for Magento 2: Filtered and sorted category pages get NOINDEX](docs/filtered-noindex.png)
+*Filtered and sorted category pages get NOINDEX* The plain category URL stays INDEX,FOLLOW. The same category with a color filter, two filters or a sort order gets NOINDEX,FOLLOW, so search engines skip the thousands of filter combinations but still follow product links.
+
+![Layered Nav Noindex for Magento 2: The robots tag in the page head](docs/page-source.png)
+*The robots tag in the page head* This is the head of the real filtered page, women/tops-women.html?color=50. The module only changes the robots meta tag. Title and content stay as they are.
+
+![Layered Nav Noindex for Magento 2: Pagination and tracking links stay indexable](docs/kept-indexable.png)
+*Pagination and tracking links stay indexable* Page 2 of a category and links with utm or gclid tracking tags keep INDEX,FOLLOW, so ad and newsletter traffic does not change how the page is indexed. Search result pages get NOINDEX.
+
+![Layered Nav Noindex for Magento 2: Settings](docs/settings.png)
+*Settings* Pick the robots value, the parameters that keep a page indexable, the tracking parameters to ignore, and single filters you want indexed, such as color. Each store view can have its own values.
+
+![Layered Nav Noindex for Magento 2, step by step](docs/flow.gif)
+
+<!-- mcm-screenshots:end -->
+
 ## Install with Composer
 
 ```bash
