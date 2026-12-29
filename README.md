@@ -157,6 +157,10 @@ Keeping filter pages out of the index is one part of catalog SEO. Page speed and
 
 For ongoing help, see our [Magento support plans](https://www.mconnectmedia.com/magento-support-services). If your store needs filter or SEO rules this module doesn't have, our [Magento module development](https://www.mconnectmedia.com/magento-module-development) team builds them.
 
+## Related data
+
+If you want to see how much of your own traffic is crawlers, the script and the counts from our servers are in [store-crawler-data](https://github.com/mcsventures/store-crawler-data).
+
 ## More free extensions from M-Connect Media
 
 - Payflow Guard: [GitHub](https://github.com/mcsventures/magento2-payflow-guard), [product page](https://www.mconnectmedia.com/magento-2-payflow-guard.html)
